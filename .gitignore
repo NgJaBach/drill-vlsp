@@ -1,0 +1,8 @@
+__pycache__
+*.zip
+/src/training/models/*
+dataset/*
+src/models/phase1/logs
+src/models/phase2/logs
+src/models/phase3/logs
+src/models/full-pipeline/process_data

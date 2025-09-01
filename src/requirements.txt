@@ -1,0 +1,16 @@
+backoff
+datasets
+langchain
+langchain_community
+langchain_core
+langchain_huggingface
+langchain_text_splitters
+numpy
+openai
+pandas
+sentence_transformers
+tqdm
+faiss-cpu
+
+# pip install transformers
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
